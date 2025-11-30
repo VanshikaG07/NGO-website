@@ -1,0 +1,145 @@
+export const mockData = {
+    stats: {
+        livesImpacted: 15000,
+        fundsRaised: 250000,
+        projectsCompleted: 120,
+        volunteers: 450,
+    },
+    causes: [
+        {
+            id: 1,
+            title: "Clean Water for Villages",
+            description: "Providing safe drinking water to remote villages in rural regions to prevent waterborne diseases. Access to clean water is a fundamental human right, yet millions still suffer from lack of it.",
+            detailedDescription: "In many remote villages, women and children walk miles every day to fetch water that is often contaminated. This project aims to install sustainable water purification systems and build wells in 50 villages. By providing clean water, we can drastically reduce the incidence of waterborne diseases like cholera and typhoid, improve overall health, and allow children to attend school instead of fetching water. We also conduct workshops on hygiene and sanitation to ensure long-term benefits for the community.",
+            impact: [
+                "Install 50 deep tube wells in drought-prone areas.",
+                "Distribute 1000+ water filtration kits to families.",
+                "Conduct hygiene awareness camps for 5000+ villagers."
+            ],
+            image: "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&q=80&w=800",
+            goal: 50000,
+            raised: 35000,
+            category: "Health",
+        },
+        {
+            id: 2,
+            title: "Education for Every Child",
+            description: "Building schools and providing study materials for underprivileged children. Education is the key to breaking the cycle of poverty.",
+            detailedDescription: "Millions of children are out of school due to poverty, lack of infrastructure, or social barriers. Our 'Education for Every Child' initiative focuses on building safe learning environments, providing textbooks, uniforms, and scholarships to deserving students. We believe that every child deserves the opportunity to learn and dream. This project will not only construct new classrooms but also train teachers and set up computer labs to bridge the digital divide.",
+            impact: [
+                "Construct 10 new classrooms in underserved areas.",
+                "Provide scholarships to 200 meritorious students.",
+                "Set up 5 computer labs for digital literacy."
+            ],
+            image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=800",
+            goal: 75000,
+            raised: 45000,
+            category: "Education",
+        },
+        {
+            id: 3,
+            title: "Reforestation Drive",
+            description: "Planting 10,000 trees to combat climate change and restore local ecosystems. Trees are the lungs of our planet.",
+            detailedDescription: "Deforestation has led to severe environmental degradation, loss of biodiversity, and climate change. Our Reforestation Drive aims to restore the green cover by planting native tree species that support local wildlife and improve soil quality. We involve local communities in the planting and maintenance process, creating green jobs and fostering a sense of ownership. This project is not just about planting trees; it's about restoring the balance of nature for future generations.",
+            impact: [
+                "Plant 10,000 native trees in deforested zones.",
+                "Restore 50 hectares of degraded land.",
+                "Create 100+ green jobs for local communities."
+            ],
+            image: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800",
+            goal: 25000,
+            raised: 12000,
+            category: "Environment",
+        },
+        {
+            id: 4,
+            title: "Healthcare Camps",
+            description: "Organizing free medical checkups and distributing medicines in slum areas. Quality healthcare should be accessible to all.",
+            detailedDescription: "Many people in urban slums and rural areas lack access to basic healthcare facilities. Our Healthcare Camps bring doctors, nurses, and medicines directly to their doorsteps. We provide general checkups, eye exams, dental care, and distribute essential medicines free of cost. We also focus on maternal and child health, providing prenatal care and nutritional supplements. Your support helps us save lives and build a healthier society.",
+            impact: [
+                "Organize 20 free medical camps in slum areas.",
+                "Provide free medicines to 5000+ patients.",
+                "Screen 1000+ people for diabetes and hypertension."
+            ],
+            image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800",
+            goal: 40000,
+            raised: 28000,
+            category: "Health",
+        },
+    ],
+    stories: [
+        {
+            id: 1,
+            title: "A New Beginning for Ravi",
+            excerpt: "How education transformed the life of a young boy from a remote village.",
+            content: "Ravi was just 8 years old when he was forced to work in a brick kiln to support his family. His hands were rough, and his eyes held a sadness no child should know. When our volunteers first met him, he had never held a pencil. Through our 'Education for Every Child' program, we convinced his parents to let him attend our bridge school. Initially shy and withdrawn, Ravi blossomed in the classroom. He showed a remarkable aptitude for mathematics. Today, five years later, Ravi is top of his class in the local high school and dreams of becoming an engineer to build better houses for his village. His story is a testament to the power of education to change lives.",
+            quote: "I never thought I would go to school. Now I want to build schools for others.",
+            image: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&q=80&w=800",
+            date: "2023-10-15",
+            author: "Sarah Jenkins",
+        },
+        {
+            id: 2,
+            title: "The Green Warriors",
+            excerpt: "Our volunteers planted 500 trees this weekend. Here is how it went.",
+            content: "It was a crisp Saturday morning when 50 volunteers, ranging from college students to retirees, gathered at the outskirts of the city. Armed with shovels, saplings, and determination, they were our 'Green Warriors'. The area had been a barren wasteland for years, a victim of urban sprawl. Over the next six hours, laughter and hard work filled the air as 500 native saplings found their new home. Local residents joined in, bringing water and snacks. By sunset, the landscape had transformed. This event wasn't just about planting trees; it was about planting hope and community spirit. We look forward to watching this new forest grow.",
+            quote: "Planting a tree is the best way to believe in tomorrow.",
+            image: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=800",
+            date: "2023-11-02",
+            author: "Mike Ross",
+        },
+        {
+            id: 3,
+            title: "Healing Hands",
+            excerpt: "Providing critical medical care to the elderly in rural districts.",
+            content: "In the remote district of Sitapur, access to a doctor means a day-long journey. For the elderly, this is often impossible. Dr. Emily Chen and her team of volunteer medics decided to change that. They set up a mobile clinic that travels to a different village every week. Last month, they treated Mrs. Devi, a 70-year-old woman suffering from severe arthritis and untreated cataracts. She had been bedridden for months. The team provided her with medication and arranged for a free cataract surgery at a partner hospital. Last week, Mrs. Devi walked to the clinic to thank the team, seeing clearly for the first time in years. Her smile was the best reward.",
+            quote: "Healthcare is about dignity, not just medicine.",
+            image: "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=800",
+            date: "2023-11-20",
+            author: "Dr. Emily Chen",
+        },
+    ],
+    testimonials: [
+        {
+            id: 1,
+            name: "Anita Roy",
+            role: "Beneficiary",
+            quote: "The scholarship helped my daughter continue her studies. We are forever grateful.",
+            image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200",
+        },
+        {
+            id: 2,
+            name: "John Doe",
+            role: "Donor",
+            quote: "Transparency is why I support this NGO. I know exactly where my money goes.",
+            image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+        },
+        {
+            id: 3,
+            name: "Priya Singh",
+            role: "Volunteer",
+            quote: "Volunteering here has given me a sense of purpose I never found elsewhere.",
+            image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+        },
+    ],
+    team: [
+        {
+            id: 1,
+            name: "David Kim",
+            role: "Founder & CEO",
+            image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400",
+        },
+        {
+            id: 2,
+            name: "Elena Rodriguez",
+            role: "Head of Operations",
+            image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400",
+        },
+        {
+            id: 3,
+            name: "James Wilson",
+            role: "Community Manager",
+            image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400",
+        },
+    ],
+};
